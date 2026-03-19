@@ -1,0 +1,9 @@
+venv/
+data/archive.zip
+data/station_hour.csv
+data/city_hour.csv
+data/station_day.csv
+__pycache__/
+*.pyc
+backend/model.pkl
+backend/label_encoder.pkl
