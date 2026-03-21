@@ -68,7 +68,7 @@ col1, col2 = st.columns([3, 2])
 
 with col1:
     st.subheader("🗺️ India AQI Map")
-    df = pd.read_csv('../data/city_day.csv')
+    df = pd.read_csv('city_day.csv')
     df.dropna(subset=['AQI'], inplace=True)
     city_avg = df.groupby('City')['AQI'].mean()
 
