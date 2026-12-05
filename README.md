@@ -56,4 +56,4 @@ streamlit run app.py
 ```
 
 ## 👨‍💻 Made by
-**Ayush Parashar** | B.Tech AI & DS
+**Ayush Parashar** 
